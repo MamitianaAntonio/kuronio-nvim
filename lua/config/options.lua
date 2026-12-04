@@ -12,7 +12,7 @@ vim.opt.scrolloff = 8
 vim.opt.sidescrolloff = 8
 
 vim.api.nvim_set_hl(0, "Visual", {
-  bg = "#2a2a2a",
+  bg = require("config.kuronio-theme").palette().visual,
   bold = false,
 })
 
